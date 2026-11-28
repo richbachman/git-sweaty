@@ -26297,5 +26297,18 @@
     "start_date_local": "2026-11-26T10:06:39Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 41298.0,
+    "elevation_gain": 100.0,
+    "id": "21156848938",
+    "moving_time": 5306.0,
+    "name": "CoyoteUgly",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-11-28T10:05:30Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
