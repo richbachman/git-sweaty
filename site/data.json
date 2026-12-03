@@ -18242,6 +18242,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21189789524",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 7,
+      "name": "Zwift - Tempus Fugit in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21202854976",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 7,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21214809382",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -35600,6 +35618,15 @@
           "distance": 35768.0,
           "elevation_gain": 225.0,
           "moving_time": 3675.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21202854976"
+          ],
+          "count": 1,
+          "distance": 38118.2,
+          "elevation_gain": 59.0,
+          "moving_time": 3680.0
         }
       },
       "WeightTraining": {
@@ -35962,6 +35989,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2677.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21214809382"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2851.0
         }
       },
       "Workout": {
@@ -35977,7 +36013,7 @@
       }
     }
   },
-  "generated_at": "2026-12-02T12:57:55.103161+00:00",
+  "generated_at": "2026-12-03T17:05:00.161190+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/10303064",
   "repo": "richbachman/git-sweaty",

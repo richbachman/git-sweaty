@@ -26349,5 +26349,31 @@
     "start_date_local": "2026-12-01T07:43:50Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 38118.2,
+    "elevation_gain": 59.0,
+    "id": "21202854976",
+    "moving_time": 3680.0,
+    "name": "Zwift - Tempus Fugit in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-02T07:59:22Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21214809382",
+    "moving_time": 2851.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-03T07:38:25Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
