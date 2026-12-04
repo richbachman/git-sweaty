@@ -26375,5 +26375,18 @@
     "start_date_local": "2026-12-03T07:38:25Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 34681.0,
+    "elevation_gain": 52.0,
+    "id": "21226756063",
+    "moving_time": 4779.0,
+    "name": "CoffeeRide",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-04T06:47:14Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
