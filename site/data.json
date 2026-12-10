@@ -18305,6 +18305,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21274118789",
       "year": 2026
+    },
+    {
+      "date": "2026-12-09",
+      "hour": 7,
+      "name": "Zwift - Pacer Group Ride with Coco",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21286351422",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -35708,6 +35717,15 @@
           "distance": 33496.8,
           "elevation_gain": 53.0,
           "moving_time": 3610.0
+        },
+        "2026-12-09": {
+          "activity_ids": [
+            "21286351422"
+          ],
+          "count": 1,
+          "distance": 36123.0,
+          "elevation_gain": 343.0,
+          "moving_time": 3631.0
         }
       },
       "WeightTraining": {
@@ -36103,7 +36121,7 @@
       }
     }
   },
-  "generated_at": "2026-12-09T01:12:15.722075+00:00",
+  "generated_at": "2026-12-10T05:33:30.350129+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/10303064",
   "repo": "richbachman/git-sweaty",
