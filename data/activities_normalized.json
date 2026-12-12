@@ -26466,5 +26466,18 @@
     "start_date_local": "2026-12-10T07:42:14Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 40556.2,
+    "elevation_gain": 371.0,
+    "id": "21309241330",
+    "moving_time": 4371.0,
+    "name": "Zwift - Pacer Group Ride with Betty",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-11T07:48:40Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

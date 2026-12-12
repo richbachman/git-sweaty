@@ -18323,6 +18323,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21297804488",
       "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 7,
+      "name": "Zwift - Pacer Group Ride with Betty",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21309241330",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -35735,6 +35744,15 @@
           "distance": 36123.0,
           "elevation_gain": 343.0,
           "moving_time": 3631.0
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "21309241330"
+          ],
+          "count": 1,
+          "distance": 40556.2,
+          "elevation_gain": 371.0,
+          "moving_time": 4371.0
         }
       },
       "WeightTraining": {
@@ -36139,7 +36157,7 @@
       }
     }
   },
-  "generated_at": "2026-12-11T07:29:40.107024+00:00",
+  "generated_at": "2026-12-12T07:27:20.474389+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/10303064",
   "repo": "richbachman/git-sweaty",
