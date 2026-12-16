@@ -26518,5 +26518,18 @@
     "start_date_local": "2026-12-14T07:44:53Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 32506.8,
+    "elevation_gain": 133.0,
+    "id": "21354709097",
+    "moving_time": 3753.0,
+    "name": "Zwift - 60min Riders Choice",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-15T07:37:20Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
