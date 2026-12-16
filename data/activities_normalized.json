@@ -26531,5 +26531,18 @@
     "start_date_local": "2026-12-15T07:37:20Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 39408.6,
+    "elevation_gain": 114.0,
+    "id": "21366715798",
+    "moving_time": 3642.0,
+    "name": "Zwift - Pacer Group Ride with Coco",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-16T07:30:37Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
