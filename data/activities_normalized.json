@@ -26570,5 +26570,18 @@
     "start_date_local": "2026-12-18T08:03:39Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 53628.1,
+    "elevation_gain": 212.0,
+    "id": "21401700630",
+    "moving_time": 5464.0,
+    "name": "Zwift - Aerobic Foundation Marathon",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-19T10:40:41Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
