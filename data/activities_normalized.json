@@ -26583,5 +26583,31 @@
     "start_date_local": "2026-12-19T10:40:41Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 100690.0,
+    "elevation_gain": 423.0,
+    "id": "21414104315",
+    "moving_time": 12825.0,
+    "name": "SomeGreatWeather",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-20T10:52:12Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21420510726",
+    "moving_time": 2164.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-21T07:36:02Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

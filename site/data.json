@@ -18404,6 +18404,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21401700630",
       "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 10,
+      "name": "SomeGreatWeather",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21414104315",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-21",
+      "hour": 7,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21420510726",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -35012,6 +35030,15 @@
           "distance": 34235.0,
           "elevation_gain": 73.0,
           "moving_time": 4440.0
+        },
+        "2026-12-20": {
+          "activity_ids": [
+            "21414104315"
+          ],
+          "count": 1,
+          "distance": 100690.0,
+          "elevation_gain": 423.0,
+          "moving_time": 12825.0
         }
       },
       "VirtualRide": {
@@ -36286,6 +36313,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2821.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21420510726"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2164.0
         }
       },
       "Workout": {
@@ -36301,7 +36337,7 @@
       }
     }
   },
-  "generated_at": "2026-12-20T19:07:41.532801+00:00",
+  "generated_at": "2026-12-21T22:25:53.992903+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/10303064",
   "repo": "richbachman/git-sweaty",
