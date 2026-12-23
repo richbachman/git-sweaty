@@ -26622,5 +26622,18 @@
     "start_date_local": "2026-12-22T08:36:37Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 35796.0,
+    "elevation_gain": 147.0,
+    "id": "21445932069",
+    "moving_time": 3662.0,
+    "name": "Zwift - 8/6/4min Threshold",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-23T10:32:21Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
