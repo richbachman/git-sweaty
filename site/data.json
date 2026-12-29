@@ -18476,6 +18476,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21498590010",
       "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 10,
+      "name": "Zwift - W01 D2 Easy ride",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21512702343",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -35996,6 +36005,15 @@
           "distance": 81045.1,
           "elevation_gain": 335.0,
           "moving_time": 7609.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21512702343"
+          ],
+          "count": 1,
+          "distance": 33022.1,
+          "elevation_gain": 133.0,
+          "moving_time": 3610.0
         }
       },
       "WeightTraining": {
@@ -36445,7 +36463,7 @@
       }
     }
   },
-  "generated_at": "2026-12-29T00:06:37.802629+00:00",
+  "generated_at": "2026-12-29T21:45:53.273401+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/10303064",
   "repo": "richbachman/git-sweaty",
