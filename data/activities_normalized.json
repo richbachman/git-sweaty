@@ -26700,5 +26700,31 @@
     "start_date_local": "2026-12-29T10:46:26Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 11984.8,
+    "elevation_gain": 64.0,
+    "id": "21523478348",
+    "moving_time": 1208.0,
+    "name": "Zwift - Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-30T09:05:13Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 19239.9,
+    "elevation_gain": 31.0,
+    "id": "21523887040",
+    "moving_time": 1878.0,
+    "name": "Zwift - W01 D3 Sweet spot",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-30T09:36:02Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
